@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- Blanca (Half Note) -->
+  <ellipse cx="19" cy="37" rx="9" ry="6.5" transform="rotate(-20 19 37)" fill="none" stroke="#ff9f0a" stroke-width="2.5"/>
+  <line x1="27.5" y1="34" x2="27.5" y2="8" stroke="#ff9f0a" stroke-width="3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- Silencio de Corchea (Eighth Rest) -->
+  <path d="M26,18 Q32,18 32,24 Q32,32 24,32 L18,40" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="26" cy="18" r="3.5" fill="currentColor"/>
+</svg>

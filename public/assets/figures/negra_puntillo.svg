@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- Negra con puntillo (Dotted Quarter) -->
+  <ellipse cx="15" cy="37" rx="8.5" ry="6" transform="rotate(-20 15 37)" fill="#ffd700"/>
+  <line x1="23" y1="34" x2="23" y2="8" stroke="#ffd700" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="35" cy="37" r="3" fill="#ffd700"/>
+</svg>

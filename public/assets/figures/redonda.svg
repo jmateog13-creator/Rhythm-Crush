@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- Redonda (Whole Note) - elipse hueca con hueco interior -->
+  <ellipse cx="24" cy="30" rx="13" ry="9" fill="none" stroke="#ff3b5c" stroke-width="3"/>
+  <ellipse cx="24" cy="30" rx="6" ry="4" transform="rotate(-15 24 30)" fill="#0a0a14"/>
+</svg>

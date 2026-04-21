@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(echo \"Started, PID=$!\")",
+      "Read(//tmp/**)",
+      "Bash(xattr -d com.apple.quarantine node_modules/@rollup/rollup-darwin-arm64/rollup.darwin-arm64.node)"
+    ]
+  }
+}

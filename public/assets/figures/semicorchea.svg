@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- Semicorchea (Sixteenth Note) - dos flags -->
+  <ellipse cx="18" cy="38" rx="9" ry="6" transform="rotate(-20 18 38)" fill="#bf5fff"/>
+  <line x1="26.5" y1="35" x2="26.5" y2="7" stroke="#bf5fff" stroke-width="3" stroke-linecap="round"/>
+  <!-- Flag 1 -->
+  <path d="M26.5 7 Q42 13 34 22" stroke="#bf5fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <!-- Flag 2 -->
+  <path d="M26.5 14 Q40 19 32 28" stroke="#bf5fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</svg>

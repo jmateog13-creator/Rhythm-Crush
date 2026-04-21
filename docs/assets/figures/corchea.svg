@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <!-- Corchea (Eighth Note) -->
+  <ellipse cx="18" cy="38" rx="9" ry="6" transform="rotate(-20 18 38)" fill="#00f5ff"/>
+  <line x1="26.5" y1="35" x2="26.5" y2="8" stroke="#00f5ff" stroke-width="3" stroke-linecap="round"/>
+  <!-- Flag -->
+  <path d="M26.5 8 Q42 14 34 26" stroke="#00f5ff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</svg>

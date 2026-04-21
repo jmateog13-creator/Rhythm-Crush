@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rhythm Crush: El Compàs Perfecte</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./src/styles/main.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  SCREEN 1: LANDING / MENÚ PRINCIPAL                    -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <div id="screen-menu" class="screen active">
+
+    <!-- Fons animat -->
+    <div class="landing-bg" aria-hidden="true">
+      <div class="lb-glow lb-glow-cyan"></div>
+      <div class="lb-glow lb-glow-purple"></div>
+      <div class="lb-staff"></div>
+      <div class="lb-notes" id="lbNotes"></div>
+    </div>
+
+    <!-- Layout de dues columnes -->
+    <div class="landing-layout">
+
+      <!-- Columna esquerra: text + botons -->
+      <div class="landing-hero">
+        <div class="landing-eyebrow">
+          <span class="le-dot"></span>
+          <span>AulaTech · Educació Musical</span>
+        </div>
+
+        <h1 class="landing-title">
+          <span class="lt-rhythm">Rhythm</span>
+          <span class="lt-crush">Crush</span>
+          <span class="lt-sub">El Compàs Perfecte</span>
+        </h1>
+
+        <p class="landing-tagline">
+          Uneix figures musicals i completa el compàs.<br>
+          <span class="lt-accent">Sense càstigs. Pura música.</span>
+        </p>
+
+        <div class="landing-actions">
+          <button class="btn-cta btn-cta-play" id="btn-play">
+            <span class="btn-cta-icon">▶</span>
+            <span>Jugar ara</span>
+            <span class="btn-cta-glow"></span>
+          </button>
+          <button class="btn-cta btn-cta-tut" id="btn-tutorial">
+            <span class="btn-cta-icon">♪</span>
+            <span>Com es juga?</span>
+          </button>
+        </div>
+
+        <div class="landing-chips">
+          <span class="lchip">🎵 18 Nivells</span>
+          <span class="lchip">⭐ 5 Mons</span>
+          <span class="lchip">🎓 ESO</span>
+        </div>
+      </div>
+
+      <!-- Columna dreta: game frame animat -->
+      <div class="landing-preview" aria-hidden="true">
+        <div class="lp-gameframe">
+
+          <!-- HUD del game frame -->
+          <div class="lp-gf-hud">
+            <span class="lp-gf-level">◈ Nivell 1</span>
+            <div class="lp-gf-bar-wrap">
+              <div class="lp-gf-bar"></div>
+            </div>
+            <span class="lp-gf-score">x3 🔥</span>
+          </div>
+
+          <!-- Grid 5×4  (lpB1 i lpB2 = dues negres adjacents = 1+1 = 2.0) -->
+          <div class="lp-grid" id="lpGrid">
+            <div class="lp-brick" style="--d:.5s"><img class="lp-icon" src="./assets/figures/semicorchea.svg"   alt=""></div>
+            <div class="lp-brick" style="--d:.1s"><img class="lp-icon" src="./assets/figures/negra.svg"         alt=""></div>
+            <div class="lp-brick" style="--d:.3s"><img class="lp-icon" src="./assets/figures/blanca.svg"        alt=""></div>
+            <div class="lp-brick lp-silence"><img class="lp-icon" src="./assets/figures/silencio_negra.svg"     alt=""></div>
+            <div class="lp-brick" style="--d:.6s"><img class="lp-icon" src="./assets/figures/corchea.svg"       alt=""></div>
+
+            <div class="lp-brick" style="--d:.4s"><img class="lp-icon" src="./assets/figures/negra_puntillo.svg" alt=""></div>
+            <div class="lp-brick" style="--d:.2s" id="lpB1"><img class="lp-icon" src="./assets/figures/negra.svg" alt=""></div>
+            <div class="lp-brick" style="--d:.1s"><img class="lp-icon" src="./assets/figures/redonda.svg"       alt=""></div>
+            <div class="lp-brick" style="--d:.5s"><img class="lp-icon" src="./assets/figures/corchea.svg"       alt=""></div>
+            <div class="lp-brick" style="--d:.3s"><img class="lp-icon" src="./assets/figures/semicorchea.svg"   alt=""></div>
+
+            <div class="lp-brick" style="--d:.6s"><img class="lp-icon" src="./assets/figures/corchea.svg"       alt=""></div>
+            <div class="lp-brick" style="--d:.2s" id="lpB2"><img class="lp-icon" src="./assets/figures/negra.svg" alt=""></div>
+            <div class="lp-brick" style="--d:.4s"><img class="lp-icon" src="./assets/figures/negra_puntillo.svg" alt=""></div>
+            <div class="lp-brick lp-silence"><img class="lp-icon" src="./assets/figures/silencio_corchea.svg"   alt=""></div>
+            <div class="lp-brick" style="--d:.3s"><img class="lp-icon" src="./assets/figures/blanca.svg"        alt=""></div>
+
+            <div class="lp-brick" style="--d:.5s"><img class="lp-icon" src="./assets/figures/negra.svg"         alt=""></div>
+            <div class="lp-brick" style="--d:.1s"><img class="lp-icon" src="./assets/figures/blanca.svg"        alt=""></div>
+            <div class="lp-brick" style="--d:.6s"><img class="lp-icon" src="./assets/figures/corchea.svg"       alt=""></div>
+            <div class="lp-brick" style="--d:.4s"><img class="lp-icon" src="./assets/figures/semicorchea.svg"   alt=""></div>
+            <div class="lp-brick" style="--d:.2s"><img class="lp-icon" src="./assets/figures/blanca_puntillo.svg" alt=""></div>
+          </div>
+
+          <!-- Traç de neó: lpB1 (col1,row1) → lpB2 (col1,row2) — vertical -->
+          <svg class="lp-trace-svg" id="lpTraceSvg" viewBox="0 0 250 200" preserveAspectRatio="none">
+            <!-- Halo -->
+            <line class="lp-trace-halo" id="lpHalo"
+              x1="87.5" y1="62.5" x2="87.5" y2="112.5"
+              stroke="rgba(0,245,255,0.25)" stroke-width="14"
+              stroke-linecap="round" opacity="0"/>
+            <!-- Línia principal -->
+            <line class="lp-trace-core" id="lpCore"
+              x1="87.5" y1="62.5" x2="87.5" y2="112.5"
+              stroke="#00f5ff" stroke-width="3.5"
+              stroke-linecap="round" opacity="0"/>
+            <!-- Nodes -->
+            <circle id="lpD1" cx="87.5" cy="62.5"  r="5.5" fill="#00f5ff" opacity="0"/>
+            <circle id="lpD2" cx="87.5" cy="112.5" r="5.5" fill="#00f5ff" opacity="0"/>
+          </svg>
+
+          <!-- Badge de resultat -->
+          <div class="lp-result-badge">
+            <span class="lp-rb-text">2 / 2</span>
+            <span class="lp-rb-label">Compàs Perfecte ✓</span>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /landing-layout -->
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  SCREEN 2: TUTORIAL INTERACTIU                         -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <div id="screen-tutorial" class="screen">
+    <div class="tutorial-container">
+      <button class="btn-back" id="btn-tutorial-back">← Torna</button>
+      <h2 class="tutorial-title">Com Jugar</h2>
+
+      <div class="slides-wrapper" id="slidesWrapper">
+
+        <!-- SLIDE 1: Les figures -->
+        <div class="slide active" data-slide="0">
+          <h3>Les Figures Musicals</h3>
+          <p>Cada rajola té un <strong>valor rítmic</strong>. La teva missió: sumar <strong>exactament</strong> el valor del compàs.</p>
+
+          <div class="fig-table">
+            <div class="ft-row"><img class="ft-sym" src="./assets/figures/semicorchea.svg"    alt="Semicorxera"><span class="ft-name">Semicorxera</span><span class="ft-frac" style="color:#bf5fff">¼</span></div>
+            <div class="ft-row"><img class="ft-sym" src="./assets/figures/corchea.svg"         alt="Corxera"><span class="ft-name">Corxera</span><span class="ft-frac" style="color:#00f5ff">½</span></div>
+            <div class="ft-row ft-highlight"><img class="ft-sym" src="./assets/figures/negra.svg" alt="Negra"><span class="ft-name">Negra</span><span class="ft-frac" style="color:#39ff14">1</span></div>
+            <div class="ft-row"><img class="ft-sym" src="./assets/figures/negra_puntillo.svg"  alt="Negra puntet"><span class="ft-name">Negra amb puntet</span><span class="ft-frac" style="color:#ffd700">1½</span></div>
+            <div class="ft-row"><img class="ft-sym" src="./assets/figures/blanca.svg"          alt="Blanca"><span class="ft-name">Blanca</span><span class="ft-frac" style="color:#ff9f0a">2</span></div>
+            <div class="ft-row"><img class="ft-sym" src="./assets/figures/blanca_puntillo.svg" alt="Blanca puntet"><span class="ft-name">Blanca amb puntet</span><span class="ft-frac" style="color:#ff6b35">3</span></div>
+            <div class="ft-row"><img class="ft-sym" src="./assets/figures/redonda.svg"         alt="Rodona"><span class="ft-name">Rodona</span><span class="ft-frac" style="color:#ff3b5c">4</span></div>
+          </div>
+          <div class="tip-box">💡 El <strong>puntet (·)</strong> sempre suma la meitat del valor de la figura</div>
+        </div>
+
+        <!-- SLIDE 2: Mini-joc interactiu -->
+        <div class="slide" data-slide="1">
+          <h3>Prova-ho ara!</h3>
+          <p>Arrossega sobre les rajoles veïnes per sumar exactament <strong>2 temps</strong>. Pots usar una blanca sola o dos negres juntes.</p>
+
+          <div class="mini-game" id="miniGame">
+            <div class="mg-header">
+              <span class="mg-target-label">Objectiu: <strong>2 temps</strong></span>
+              <div class="mg-progress-track">
+                <div class="mg-progress-fill" id="mgFill"></div>
+              </div>
+              <span class="mg-sum" id="mgSum">0 / 2</span>
+            </div>
+
+            <div class="mg-grid" id="mgGrid">
+              <!-- Generat per tutorial.js -->
+            </div>
+
+            <div class="mg-feedback" id="mgFeedback"></div>
+          </div>
+
+          <div class="tip-box">💡 Pots arrossegar en totes les <strong>8 direccions</strong> (diagonal inclosa)!</div>
+        </div>
+
+        <!-- SLIDE 3: Regles -->
+        <div class="slide" data-slide="2">
+          <h3>Sense càstigs · Pura música</h3>
+          <p>Pots jugar sense por. Experimenta fins trobar el compàs perfecte.</p>
+
+          <div class="rules-list">
+            <div class="rule-item rule-success">
+              <div class="rule-icon">✓</div>
+              <div>
+                <strong>Compàs perfecte</strong><br>
+                <small>Les rajoles exploten i en cauen de noves</small>
+              </div>
+            </div>
+            <div class="rule-item rule-warn">
+              <div class="rule-icon">✕</div>
+              <div>
+                <strong>Et passes del valor</strong><br>
+                <small>Línia vermella · la rajola queda bloquejada</small>
+              </div>
+            </div>
+            <div class="rule-item rule-info">
+              <div class="rule-icon" style="background:#fff;color:#222">█</div>
+              <div>
+                <strong>Silencis (blancs)</strong><br>
+                <small>Obstacles inamovibles — no es poden connectar</small>
+              </div>
+            </div>
+            <div class="rule-item rule-neutral">
+              <div class="rule-icon">↺</div>
+              <div>
+                <strong>Deixa anar sense completar</strong><br>
+                <small>Sense penalització — torna a intentar</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="tip-box">🎯 Assoleix la puntuació objectiu per guanyar <strong>3 estrelles ⭐⭐⭐</strong></div>
+        </div>
+
+      </div><!-- /slides-wrapper -->
+
+      <div class="slide-controls">
+        <button class="slide-dot active" data-target="0"></button>
+        <button class="slide-dot" data-target="1"></button>
+        <button class="slide-dot" data-target="2"></button>
+      </div>
+
+      <div class="tutorial-nav">
+        <button class="btn-ghost slide-prev" id="slidePrev">← Anterior</button>
+        <button class="btn-primary slide-next" id="slideNext">Següent →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  SCREEN 3: MAPA DE NIVELLS                             -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <div id="screen-levelmap" class="screen">
+    <div class="levelmap-header">
+      <button class="btn-back" id="btn-levelmap-back">← Menú</button>
+      <h2>Mapa de Nivells</h2>
+      <div class="total-score-badge">
+        <span id="totalScoreDisplay">0</span> pts
+      </div>
+    </div>
+    <div class="levelmap-scroll" id="levelmapScroll">
+      <div class="levelmap-path" id="levelmapPath"></div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!--  SCREEN 4: GAME (Phaser canvas container)              -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <div id="screen-game" class="screen">
+    <div id="game-container"></div>
+
+    <div class="game-hud" id="gameHud">
+      <button class="btn-back hud-btn" id="btn-game-back">✕</button>
+      <div class="hud-info">
+        <div class="hud-block">
+          <span class="hud-label">Nivell</span>
+          <span class="hud-value" id="hudLevelName">—</span>
+        </div>
+        <div class="hud-block">
+          <span class="hud-label">Compàs</span>
+          <span class="hud-value" id="hudCompass">?/4</span>
+        </div>
+        <div class="hud-block combo-block">
+          <span class="hud-label">Combo</span>
+          <span class="hud-value combo-value" id="hudCombo">x1</span>
+        </div>
+        <div class="hud-block">
+          <span class="hud-label">Punts</span>
+          <span class="hud-value" id="hudScore">0</span>
+        </div>
+        <div class="hud-block target-block">
+          <span class="hud-label">Objectiu</span>
+          <span class="hud-value" id="hudTarget">0</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="victory-panel hidden" id="victoryPanel">
+      <div class="victory-card">
+        <div class="victory-stars" id="victoryStars">⭐⭐⭐</div>
+        <h2 class="victory-title">Compàs Perfecte!</h2>
+        <p class="victory-score">Puntuació: <strong id="victoryScoreVal">0</strong></p>
+        <div class="victory-btns">
+          <button class="btn-secondary" id="btn-retry">↺ Tornar a intentar</button>
+          <button class="btn-primary" id="btn-next-level">Següent →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./src/js/main.js"></script>
+</body>
+</html>

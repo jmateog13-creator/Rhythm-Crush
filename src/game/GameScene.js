@@ -6,6 +6,7 @@
  * Recibe: cfg (nivel), audioManager, onEvent (callback al HTML)
  */
 
+import Phaser from 'phaser';
 import { FIGURES, compassPoints } from '../js/levels-config.js';
 import { GridManager }  from './GridManager.js';
 import { TraceManager } from './TraceManager.js';
